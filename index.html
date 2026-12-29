@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra Atlas · 泰拉巨构 — 3D Mobile-City Visual Portfolio</title>
+  <meta name="description" content="Terra Atlas (泰拉巨构) Visual Portfolio: Lone Trail (Trimounts 1099) & Chernobog Approaching Lungmen interactive HD storyboards, contact sheets, offline PCG pipeline, Godot 4.8 Forward+ & Blender 5.3 Cycles.">
+  <meta property="og:title" content="Terra Atlas · 泰拉巨构 — Visual Film &amp; Engine Portfolio">
+  <meta property="og:description" content="Explore Lone Trail · Trimounts (4m44s 2K60) & Chernobog Approaching Lungmen (3m07s 2K60) via interactive HD storyboards, animated highlight reels & technical breakdowns.">
+  <meta property="og:image" content="assets/films/ep02-poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307090d'/%3E%3Crect x='5' y='6' width='6' height='20' rx='1.5' fill='%2387c1af'/%3E%3Crect x='13' y='6' width='6' height='20' rx='1.5' fill='%23eca93b'/%3E%3Crect x='21' y='6' width='6' height='20' rx='1.5' fill='%23b83a32'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-theme="lonetrail">
+  <div class="tricolor-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#cinema">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-text">
+          <span class="brand-title">TERRA ATLAS · 泰拉巨构</span>
+          <span class="brand-sub">PORTFOLIO // GODOT 4.8 × BLENDER 5.3</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#cinema" data-i18n="navCinema">视觉故事板</a>
+        <a href="#gallery" data-i18n="navGallery">镜头画廊</a>
+        <a href="#architecture" data-i18n="navArch">技术管线</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="lang-toggle" type="button">EN / 中文</button>
+        <a class="gh-link" href="https://github.com/chovy7519/terra-atlas-showcase" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Interactive Storyboard Stage -->
+    <section id="cinema" class="container">
+      <div class="hero-intro">
+        <div>
+          <div class="hero-kicker"><span class="dot"></span><span data-i18n="heroKicker">TERRA ATLAS // 3D 移动城邦视觉作品集</span></div>
+          <h1 class="hero-title" data-i18n="heroTitle">泰拉巨构 · 影像视觉作品集</h1>
+          <p class="hero-desc" data-i18n="heroDesc"></p>
+        </div>
+      </div>
+
+      <!-- Episode Switcher -->
+      <div id="film-switcher" class="film-switcher" role="tablist" aria-label="Featured Films"></div>
+
+      <!-- Interactive Visual Storyboard Stage + Chapter Sidebar -->
+      <div class="screening-shell">
+        <div class="player-column">
+          <div class="storyboard-stage">
+            <img id="stage-image" src="assets/films/ep02-01-opening.jpg" alt="Scene Frame">
+            <div class="stage-top-bar">
+              <span class="spec-pill"><span class="pulse"></span><span id="stage-pill">ACT I · 00:00</span></span>
+              <div class="stage-mode-switch" role="group" aria-label="View Mode">
+                <button class="mode-chip active" data-stage-mode="storyboard" type="button" data-i18n="modeStoryboard">高清分幕帧</button>
+                <button class="mode-chip" data-stage-mode="reel" type="button" data-i18n="modeReel">动态高光预览</button>
+                <button class="mode-chip" data-stage-mode="cover" type="button" data-i18n="modeCover">主视觉封面</button>
+              </div>
+            </div>
+
+            <button id="stage-prev" class="stage-nav prev" type="button" aria-label="Previous Scene">‹</button>
+            <button id="stage-next" class="stage-nav next" type="button" aria-label="Next Scene">›</button>
+
+            <div class="stage-bottom-bar">
+              <p id="stage-note" class="stage-note"></p>
+              <span id="frame-counter" class="frame-counter">01 / 13</span>
+            </div>
+          </div>
+
+          <div class="telemetry-strip">
+            <div class="live-readout">
+              <span id="telemetry-badge" class="telemetry-badge">ACT I // 0 M</span>
+              <span id="telemetry-scene" class="telemetry-scene">00:00</span>
+            </div>
+            <div class="telemetry-controls">
+              <button id="autoplay-btn" class="mini-btn" type="button">▶ 自动巡览</button>
+              <button id="zoom-btn" class="mini-btn" type="button" data-i18n="zoomBtn">高清大图</button>
+              <button id="copy-ts-btn" class="mini-btn" type="button" data-i18n="copyLink">复制本幕链接</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="chapter-panel" aria-label="Scene Chapters">
+          <div class="chapter-header">
+            <h3 data-i18n="chaptersTitle">分幕与高光坐标</h3>
+            <span id="chapter-count" class="chapter-count">13 FRAMES</span>
+          </div>
+          <div id="chapter-list" class="chapter-list"></div>
+        </aside>
+      </div>
+
+      <!-- Film Synopsis & Production Specs -->
+      <div class="film-details-grid">
+        <div class="detail-card">
+          <h2 id="film-title"></h2>
+          <p id="film-synopsis"></p>
+        </div>
+        <div class="detail-card">
+          <div id="specs-grid" class="specs-grid"></div>
+          <div class="qa-banner" id="film-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Breakdown & Contact-Sheet Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker" data-i18n="galleryKicker">VISUAL BREAKDOWN</div>
+            <h2 class="section-title" data-i18n="galleryTitle">镜头帧拆解与全镜接触表</h2>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Gallery Filter">
+            <button class="filter-pill active" data-filter="all" type="button" data-i18n="filterAll">全部</button>
+            <button class="filter-pill" data-filter="sheets" type="button" data-i18n="filterSheets">全镜总览 / 封面</button>
+            <button class="filter-pill" data-filter="ep02" type="button" data-i18n="filterEp02">孤星 · 特里蒙</button>
+            <button class="filter-pill" data-filter="ep01" type="button" data-i18n="filterEp01">龙门 · 切尔诺伯格</button>
+            <button class="filter-pill" data-filter="tech" type="button" data-i18n="filterTech">PCG 与引擎里程碑</button>
+          </div>
+        </div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Hybrid Pipeline Architecture & Milestones -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker" data-i18n="archKicker">ADR-004 &amp; ADR-005</div>
+            <h2 class="section-title" data-i18n="archTitle">离线确定性 PCG 与双引擎混合制片架构</h2>
+          </div>
+        </div>
+
+        <div id="arch-grid" class="arch-grid"></div>
+
+        <div class="table-wrap">
+          <table class="milestone-table">
+            <thead>
+              <tr>
+                <th data-i18n="msPhase">里程碑</th>
+                <th data-i18n="msName">交付主题</th>
+                <th data-i18n="msScope">核心能力与画面突破</th>
+                <th data-i18n="msMetric">实测指标</th>
+              </tr>
+            </thead>
+            <tbody id="milestone-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-credits">
+        <strong data-i18n="creditsLead">作者：风之 · 工具：Gemini · TRAE</strong>
+        <div data-i18n="creditsSub"></div>
+        <p class="footer-disclaimer" data-i18n="disclaimer"></p>
+      </div>
+      <div>
+        <a class="gh-link" href="https://github.com/chovy7519/terra-atlas-showcase" target="_blank" rel="noopener">chovy7519/terra-atlas-showcase</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Viewer">
+    <div class="lightbox-inner">
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-bar">
+        <div>
+          <h4 id="lightbox-title"></h4>
+          <p id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button id="lightbox-jump" class="mini-btn primary" type="button" data-i18n="jumpScene">在故事板中查看本幕</button>
+          <button id="lightbox-prev" class="mini-btn" type="button" data-i18n="prevBtn">上一张</button>
+          <button id="lightbox-next" class="mini-btn" type="button" data-i18n="nextBtn">下一张</button>
+          <button id="lightbox-close" class="mini-btn" type="button" data-i18n="closeBtn">关闭</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
